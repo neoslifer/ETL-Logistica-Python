@@ -1,0 +1,7 @@
+transportadora,cidade,tempo_entrega,custo_entrega,status,custo_por_dia
+Alfa,Aracaju,5,250,No Prazo,50.0
+Beta,Recife,8,320,Atrasado,40.0
+Gama,Salvador,4,210,No Prazo,52.5
+Delta,Fortaleza,7,290,Atrasado,41.42857142857143
+Alfa,Natal,6,270,No Prazo,45.0
+Beta,Maceió,9,350,Atrasado,38.888888888888886
